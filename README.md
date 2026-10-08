@@ -112,22 +112,23 @@ In the `problem.md` file, there is a template to TinkerCAD. Complete the program
 |:---:|:---:|:---:|:---:| :---:
 | Daylen Chun | 2nd, but Co-op till Sept 2027 | CPEN | dchun924@student.ubc.ca | ❌
 | Aly Khan Nuruddin | Graduated! 🥳 | BMEG | alykhan5@student.ubc.ca | ❌
+| Hasna Aulia | 2nd | CPEN | hasna.aulia@ubc.ca | ✅
 
 >Mind starring the repository if you enjoyed it? :)
 
 ## Inquiries
 
-If you find any mistakes/problems/suggestions in any directory or issues with the repository/git/getting things working, email (TBD)
+If you find any mistakes/problems/suggestions in any directory or issues with the repository/git/getting things working, email Hasna (hasna.aulia@ubc.ca)
 
 Feel free to use Piazza to post questions related to solving the problems. Bonus points will be awarded to posting new, unique, innovative solutions to the problems.
 
 ---
 
-### Future Updates <sub> (hopefully) </sub>
+### Future Updates <sub> (Hasna's working on them!) </sub>
 
 Updates to the repository can be found at `CHANGELOG.md`. Be sure to check there every now and then so you know whether to refresh the repository or not. I'll announce a Piazza statement if it's important too.
 
-- Create MT1 Problems
+- Create MT1 Problems (Will be released really soon for the 2026/2027 Winter Term 1)
 - Better autograder for string problems
 - Arduino debugging tips
 - Things to include in your cheatsheet md file
