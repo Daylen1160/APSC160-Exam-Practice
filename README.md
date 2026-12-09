@@ -23,8 +23,13 @@ You will have a question file, `problem.md`, and 3 C files:
 
 ### For Arduino Questions
 
-You will also have a question file, `problem.md`. At the bottom, there will be a link to open the file and create a copy on TinkerCAD. 
-- `solution.c` Do not change anything here. Answers are here. There's obviously no autograder since it's in TinkerCAD, you need to determine if your solution functions as expected as in the instructions.
+- You will also have a question file, `problem.md`. At the bottom, there will be a link to open the file and create a copy on TinkerCAD. 
+- `solution.c` Do not change anything here. Answers are here.
+- There's obviously no autograder since it's in TinkerCAD, you need to determine if your solution functions as expected as in the instructions.
+- Tip for testing: Don't just try the obvious case. Try inputs and behaviours that are more likely to show bugs, for example:
+    - Pressing the button again after a long pause
+    - Holding the button down
+    - Pressing the button many times quickly
 
 
 ## How to Access This Repository
